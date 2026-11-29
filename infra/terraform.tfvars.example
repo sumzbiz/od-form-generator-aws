@@ -1,0 +1,13 @@
+# Copy this file to terraform.tfvars and edit it.
+
+# Who may sign in. Each person gets an email with a temporary password.
+users = [
+  "yourname24bds061@skasc.ac.in",
+  "faculty.incharge@skasc.ac.in",
+]
+
+# Mumbai. The sign-in page and the bucket live here; the site itself is served worldwide by CloudFront.
+aws_region = "ap-south-1"
+
+# Sign-in lasts this many hours (1-24).
+session_hours = 12
